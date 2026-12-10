@@ -1,0 +1,8 @@
+README.md
+setup.py
+spine.py
+evez_spine.egg-info/PKG-INFO
+evez_spine.egg-info/SOURCES.txt
+evez_spine.egg-info/dependency_links.txt
+evez_spine.egg-info/requires.txt
+evez_spine.egg-info/top_level.txt

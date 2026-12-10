@@ -44,6 +44,10 @@ class Domain(str, Enum):
     RESEARCH       = "research"
     BROADCAST      = "broadcast"
 
+# Backwards-compatible alias: the README and downstream code use EventDomain.
+EventDomain = Domain
+
+
 class Status(str, Enum):
     CANONICAL     = "CANONICAL"
     CONTESTED     = "CONTESTED"

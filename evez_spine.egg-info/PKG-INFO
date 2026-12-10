@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: evez-spine
+Version: 1.1.0
+Summary: Unified append-only hash-chained event log for the EVEZ ecosystem
+Home-page: https://github.com/EvezArt/evez-spine
+Author: EvezArt
+Author-email: evezart@users.noreply.github.com
+License: AGPL-3.0
+Classifier: Development Status :: 4 - Beta
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: GNU Affero General Public License v3
+Classifier: Programming Language :: Python :: 3
+Classifier: Topic :: System :: Logging
+Requires-Python: >=3.8
+Requires-Dist: numpy>=1.24.0
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: home-page
+Dynamic: license
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary

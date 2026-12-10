@@ -1,5 +1,24 @@
 # evez-spine
 
+
+## Install
+
+```bash
+pip install -e .
+```
+
+## 60-second demo
+
+```bash
+python examples/demo.py
+```
+
+![demo](docs/demo.gif)
+
+The demo logs four events across different domains, verifies the chain, then **tampers with a stored
+event** and shows verification failing with `Hash mismatch at index 0`. A log that cannot catch its
+own edits is not a log.
+
 Unified append-only hash-chained event log for the EVEZ ecosystem.
 
 **One wire. All domains. No deletes.**
