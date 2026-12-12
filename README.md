@@ -66,3 +66,8 @@ Every event gets:
 ## License
 
 AGPL-3.0
+
+
+## Hire the author
+
+Records pipelines, verification architecture, agentic systems: steven.crawfordmaggard@gmail.com — EVIDENT pilot $7,500, deployments from $25,000.
