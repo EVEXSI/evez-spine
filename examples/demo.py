@@ -1,4 +1,6 @@
 """60-second demo: log events across domains, verify, tamper, watch it fail."""
+import sys as _sys, pathlib as _pl
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1]))
 from spine import Spine, EventDomain
 
 s = Spine(domain="evez")
